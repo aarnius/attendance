@@ -410,7 +410,8 @@ function renderSide() {
       <select id="classSelect" aria-label="Komitetas">${state.classes.map((c) => `<option value="${c.id}" ${c.id === state.currentClassId ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select>
       <div class="class-links"><button class="link-btn" data-act="new-class">+ Nauja</button><button class="link-btn" data-act="rename-class">Pervadinti</button><button class="link-btn danger" data-act="delete-class">Ištrinti</button></div></div>` : ''}
     <nav class="nav">${NAV.filter(([k]) => canViewTab(k)).map(([k, l, ic]) => `<button class="${view === k ? 'active' : ''}" data-act="tab" data-view="${k}">${ic}<span>${l}</span>${k === 'excuses' ? `<small class="nav-count" id="excuseCount" ${pendingExcuses ? '' : 'hidden'}>${pendingExcuses}</small>` : ''}</button>`).join('')}</nav>
-    <div class="side-foot">${Auth.userChip()}<button class="btn small" data-act="theme" aria-label="Keisti temą">${dark ? ICON.sun : ICON.moon}<span class="hide-sm">${dark ? 'Šviesi' : 'Tamsi'} tema</span></button></div>`;
+    <div class="side-foot">${Auth.userChip()}<button class="btn small" data-act="theme" aria-label="Keisti temą">${dark ? ICON.sun : ICON.moon}<span class="hide-sm">${dark ? 'Šviesi' : 'Tamsi'} tema</span></button></div>
+    <a class="side-credit" href="https://github.com/aarnius" target="_blank" rel="noopener noreferrer">made by <b>@aarnius</b> on GitHub</a>`;
   gsearchResults();
 }
 async function pollExcuses() {
