@@ -1,0 +1,106 @@
+LICENCIJA NAUDOTI, KEISTI IR PLATINTI
+
+1. Licencijos davėjas ir taikymo sritis
+
+Šią licenciją suteikia @aarnius (GitHub) tiek, kiek jis turi teises į šiame
+projekte esantį originalų kodą ir kitą savo sukurtą medžiagą (toliau –
+„Projektas“). Ji taikoma Projekto dalims, kurių autorių teises turi
+licencijos davėjas. Trečiųjų asmenų kūriniams, bibliotekoms, šriftams,
+vaizdams ir kitiems komponentams ši licencija netaikoma: jiems galioja jų
+atskiros licencijos ir pranešimai.
+
+2. Suteikiamas leidimas
+
+Laikantis visų šios licencijos sąlygų, licencijos davėjas suteikia jums
+neišimtinį, pasaulinį ir neatlygintiną leidimą:
+
+- gauti, įdiegti, paleisti ir naudoti Projektą;
+- keisti Projektą ir kurti jo pagrindu išvestines versijas;
+- naudoti Projektą savo organizacijos vidaus veikloje, įskaitant pritaikymą
+  konkrečios organizacijos vidaus diegimui;
+- nemokamai platinti originalias arba pakeistas Projekto kopijas pagal
+  3 skyriuje nurodytas sąlygas.
+
+Šis leidimas apima tik licencijos davėjo turimas teises. Jis neperduoda
+nuosavybės teisių į Projektą ir nesuteikia jokių teisių į trečiųjų asmenų
+komponentus, prekių ženklus ar kitą turtą.
+
+3. Privalomos platinimo sąlygos ir autorystės nurodymas
+
+Platindami Projektą arba jo dalį, įskaitant pakeistą ar išvestinę versiją,
+privalote:
+
+- kartu pateikti šios licencijos tekstą ir išsaugoti originalius autorių
+  teisių bei kitus teisinius pranešimus;
+- nepanaikinti, neslėpti, nekeisti ir nepakeisti kitu tekstu programoje
+  pateikiamo autorystės nurodymo „made by @aarnius on GitHub“; jis turi likti
+  matomas ir veikti taip, kaip numatyta originaliame Projekte;
+- aiškiai ir pastebimai nurodyti, kad platinama versija yra pakeista, ir
+  aprašyti pakeitimus (pavyzdžiui, README faile arba pakeistos versijos
+  aprašyme);
+- nepašalinti šios licencijos sąlygų ir neperduoti Projekto taip, kad
+  gavėjams būtų sudarytas įspūdis, jog jie gali nepaisyti šių sąlygų.
+
+Galite nurodyti, kad jūsų organizacija naudoja ar pritaikė savo diegimą.
+Tačiau negalite teigti ar sudaryti įspūdžio, kad jūs sukūrėte originalų
+Projektą, kad jums priklauso jo autorių teisės arba kad @aarnius ar Projekto
+autorius patvirtina, remia ar oficialiai susijęs su jūsų organizacija,
+produktu ar pakeitimais.
+
+4. Naudojimo ir komercinio platinimo apribojimai
+
+Leidžiama naudoti Projektą organizacijos vidaus veikloje, tačiau šia
+licencija neleidžiama:
+
+- parduoti Projekto ar jo kopijų, imti mokestį už teisę juo naudotis arba
+  kitaip perparduoti pagal šią licenciją suteikiamą leidimą;
+- teikti Projektą ar jo pagrindu veikiančią paslaugą tretiesiems asmenims už
+  mokestį, įskaitant mokamą prieglobos, programinės įrangos kaip paslaugos
+  (SaaS), prenumeratos ar panašią paslaugą;
+- pašalinti, pakeisti ar apeiti 3 skyriuje nurodytą autorystės nurodymą arba
+  klaidinamai priskirti sau originalaus Projekto autorystę ar nuosavybę.
+
+Šie apribojimai nepanaikina teisės nemokamai platinti Projekto kopijas,
+laikantis 3 skyriaus. Veikla, kurios ši licencija aiškiai neleidžia,
+reikalauja išankstinio rašytinio licencijos davėjo leidimo.
+
+5. Trečiųjų šalių komponentai ir teisės, kurių negalima apriboti
+
+Prieš naudodami ar platindami trečiųjų šalių komponentus, patikrinkite ir
+vykdykite jiems taikomas licencijas. Jei šios licencijos sąlyga prieštarauja
+privalomai taikytinai teisės normai arba apriboja teisę, kurios pagal
+įstatymus negalima apriboti, taikoma atitinkama teisės norma ar įstatyme
+numatyta išimtis. Ši licencija nepanaikina įstatymuose nustatytų autorių
+asmeninių neturtinių teisių ar kitų imperatyvių teisių.
+
+6. Licencijos galiojimas ir nutraukimas
+
+Leidimas galioja tol, kol laikotės šios licencijos. Esmingai pažeidus jos
+sąlygas, suteiktas leidimas nutraukiamas nuo pažeidimo momento, kiek tai
+leidžia taikytina teisė. Nutraukus leidimą, privalote nutraukti veiksmus,
+kuriems reikalingas šis leidimas, nebent licencijos davėjas raštu atnaujina
+leidimą arba taikytina teisė numato kitaip. Gavėjų, kurie teisėtai gavo
+kopijas pagal šią licenciją, teisės vertinamos pagal jų pačių veiksmus ir
+taikytiną teisę.
+
+7. Garantijos ir atsakomybė
+
+Projektas pateikiamas „toks, koks yra“, be aiškiai išreikštų ar numanomų
+garantijų, įskaitant tinkamumo konkrečiam tikslui, nepertraukiamo veikimo ar
+klaidų nebuvimo garantijas, tiek, kiek tokį atsakomybės ribojimą leidžia
+taikytina teisė. Licencijos davėjas neatsako už žalą, kilusią naudojant ar
+negalint naudoti Projektą, išskyrus atvejus, kai tokios atsakomybės negalima
+apriboti pagal įstatymus. Prieš naudodami Projektą su realiais duomenimis,
+įvertinkite jo saugumą, tinkamumą ir taikytinus duomenų apsaugos reikalavimus.
+
+8. Papildomas leidimas ir taikytina teisė
+
+Jeigu norite naudoti Projektą būdu, kurio ši licencija neleidžia, dėl
+atskiro rašytinio leidimo kreipkitės į @aarnius per
+https://github.com/aarnius.
+
+Ši licencija aiškinama kartu su Lietuvos Respublikos autorių teisių ir
+gretutinių teisių įstatymu bei kitais taikytinais teisės aktais. Ji nėra
+teisinė konsultacija ir negarantuoja, kad konkretus naudojimo atvejis atitiks
+visus jam taikomus reikalavimus. Kilus abejonių, kreipkitės į kvalifikuotą
+teisininką.

@@ -99,4 +99,6 @@ Having trouble setting up or using the system? Upload this public repository, or
 
 ## 📄 License
 
-No license has been added yet. Until the repository owner adds one, public visibility alone does not grant permission to reuse, modify or redistribute this code.
+This project is available under the custom terms in [LICENSE](LICENSE). They allow internal organizational use and free redistribution of original or modified copies, subject to attribution and change-notice requirements. Selling the project or offering it as a paid hosted service is not permitted. Third-party components remain subject to their own licenses.
+
+The application credit `made by @aarnius on GitHub` must remain visible and unchanged. The license prohibits removing or changing it, but because this is self-hosted software, it cannot technically prevent someone from editing the source; doing so violates the license. The license is based on the rights available under the [Lithuanian Law on Copyright and Related Rights](https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.81676/uVqCEpFQKv) and is not legal advice. Have it reviewed by a qualified lawyer for your specific use.
