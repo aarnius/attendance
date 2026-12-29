@@ -40,6 +40,7 @@ flowchart LR
 | `lib/server.js` | Database schema, sessions, permissions and shared server helpers |
 | `*.html`, `*.js`, `*.css` | Browser app and admin interface |
 | `forms.js` | Neutral starter templates for generated documents |
+| `AGENTS.md` | Project architecture, development guidance and recommendations for coding agents |
 | `vercel.json` | Clean URLs and scheduled backup configuration |
 
 ## 🚀 Deploy to Vercel
@@ -83,6 +84,10 @@ For a quick syntax check of the JavaScript files:
 ```bash
 find . -path './vendor' -prune -o -name '*.js' -print0 | xargs -0 -n1 node --check
 ```
+
+## 💬 Need a hand?
+
+Having trouble setting up or using the system? Upload this public repository, or share its link, with Claude, GitHub Copilot, ChatGPT or Gemini and ask for help. You can also email [Arnas](mailto:arnas@varnezas.lt). Never share student records, passwords, database URLs or other private information in an AI chat or public issue.
 
 ## 🛡️ Before using real data
 
