@@ -1,0 +1,12 @@
+{
+  "name": "Lankomumo žurnalas",
+  "short_name": "Lankomumas",
+  "lang": "lt",
+  "start_url": "/zurnalas",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6ff",
+  "theme_color": "#5357e8",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

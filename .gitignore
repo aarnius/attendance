@@ -1,0 +1,9 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.vercel/
+
+# Dependencies and local OS files
+node_modules/
+.DS_Store

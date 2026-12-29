@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#3a4de0">
+  <title>Mano lankomumas · Lankomumo žurnalas</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .me { max-width: 860px; margin: 0 auto; padding: 18px 16px 48px; }
+    .me-top { display: flex !important; flex-direction: row !important; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+    .me-top .mt-brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: -0.02em; }
+    .me-top .right { display: flex; align-items: center; gap: 8px; }
+    .who-row { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+    .who-row .lead { margin: 4px 0 0; }
+    .big-av { width: 68px; height: 68px; border-radius: 20px; object-fit: cover; flex: none; display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 1.4rem; background: var(--grad); box-shadow: var(--shadow); }
+    .me h1 { margin: 0; font-size: clamp(1.5rem, 4vw, 2rem); letter-spacing: -0.03em; font-weight: 800; }
+    .me .lead { margin: 4px 0 20px; color: var(--muted); }
+    .hero { display: grid; grid-template-columns: auto 1fr; gap: 26px; align-items: center; }
+    .ring { position: relative; width: 150px; height: 150px; }
+    .ring svg { transform: rotate(-90deg); }
+    .ring .num { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; font-size: 2.1rem; font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
+    .ring .num small { display: block; font-size: 0.62rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-top: 4px; }
+    .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .tile { background: var(--surface-2); border: 1px solid var(--line); border-radius: 14px; padding: 12px 10px; text-align: center; }
+    .tile b { display: block; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; color: var(--c); line-height: 1.1; }
+    .tile span { font-size: 0.74rem; color: var(--muted); font-weight: 600; }
+    .alert { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 16px; margin-bottom: 14px; border: 1px solid color-mix(in srgb, var(--a) 40%, transparent); background: color-mix(in srgb, var(--a) 10%, var(--surface)); }
+    .alert b { color: var(--a); }
+    .alert p { margin: 2px 0 0; font-size: 0.9rem; }
+    .okbox { border-color: color-mix(in srgb, var(--p) 40%, transparent); background: color-mix(in srgb, var(--p) 10%, var(--surface)); }
+    .okbox b { color: var(--p); }
+    .list { display: grid; gap: 8px; }
+    .row { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface-2); }
+    .row .d { min-width: 74px; font-weight: 700; font-size: 0.88rem; }
+    .row .t { flex: 1; min-width: 0; font-size: 0.9rem; }
+    .row .t small { display: block; color: var(--muted); }
+    .st { font-size: 0.78rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: color-mix(in srgb, var(--c) 16%, transparent); color: var(--c); white-space: nowrap; }
+    .mk { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; }
+    .mk img, .mk i { width: 20px; height: 20px; border-radius: 7px; object-fit: cover; flex: none; font-style: normal; display: inline-grid; place-items: center; background: var(--grad); color: #fff; font-size: 0.6rem; font-weight: 700; }
+    .toggle { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--muted); margin: 0 0 12px; cursor: pointer; }
+    .toggle input { width: 18px; height: 18px; padding: 0; accent-color: var(--brand); }
+    .excuse-form { display: grid; gap: 12px; max-width: 620px; }
+    .excuse-form label { display: grid; gap: 5px; font-size: .84rem; font-weight: 600; color: var(--muted); }
+    .excuse-form textarea { min-height: 90px; resize: vertical; }
+    .excuse-status { font-size: .78rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: var(--surface); white-space: nowrap; }
+    .myqr-card { display: grid; grid-template-columns: 160px 1fr; gap: 16px; align-items: center; }
+    .myqr { width: 160px; min-height: 160px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+    .myqr img { width: 160px; height: 160px; }
+    .student-scan-reader { min-height: 220px; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: #111; }
+    .student-scan-reader video { width: 100% !important; border-radius: 16px; }
+    @media (max-width: 560px) { .myqr-card { grid-template-columns: 1fr; justify-items: center; text-align: center; } }
+    @media (max-width: 560px) { .hero { grid-template-columns: 1fr; justify-items: center; } .tiles { width: 100%; } .ring { width: 140px; height: 140px; } .ring .num { font-size: 1.9rem; } .me table th, .me table td { padding-left: 6px; padding-right: 6px; } .row .d { min-width: 64px; } }
+  </style>
+</head>
+<body>
+  <div class="me" id="root"><p class="muted" style="padding:24px">Kraunama…</p></div>
+  <dialog id="attendanceScanDialog">
+    <form method="dialog" class="dlg">
+      <div class="dlg-head"><h3>Skenuoti lankomumo QR kodą</h3><button type="button" class="icon-btn" id="closeAttendanceScanner" aria-label="Uždaryti">&times;</button></div>
+      <p class="sub">Nukreipkite kamerą į ekrane rodomą susirinkimo arba dienos lankomumo QR kodą.</p>
+      <div id="attendanceScanReader" class="student-scan-reader"></div>
+      <p id="attendanceScanStatus" class="muted" role="status">Paspauskite „Įjungti kamerą“.</p>
+      <div class="dlg-actions"><button type="button" class="btn primary" id="startAttendanceScanner">Įjungti kamerą</button><button type="button" class="btn" id="dismissAttendanceScanner">Uždaryti</button></div>
+    </form>
+  </dialog>
+
+  <script src="/vendor/html5-qrcode.min.js"></script>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('attendance-theme');
+        if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+
+      var root = document.getElementById('root');
+      var ST = { P: ['Dalyvavo', 'var(--p)'], A: ['Nedalyvavo', 'var(--a)'], L: ['Vėlavo', 'var(--l)'], E: ['Pateisinta', 'var(--e)'] };
+      var onlyIssues = true;
+      var data = null;
+      var fastResult = null;
+      var attendanceScanner = null;
+      var attendanceScanBusy = false;
+      var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+      var dateLt = function (iso) { var p = iso.split('-').map(Number); return new Date(p[0], p[1] - 1, p[2]).toLocaleDateString('lt-LT', { month: 'short', day: 'numeric' }); };
+      var dateLong = function (iso) { var p = iso.split('-').map(Number); return new Date(p[0], p[1] - 1, p[2]).toLocaleDateString('lt-LT', { weekday: 'long', month: 'long', day: 'numeric' }); };
+      var rateCls = function (r) { return r == null ? 'na' : r >= 90 ? 'good' : r >= 80 ? 'mid' : 'low'; };
+      var rateCol = function (r) { return r == null ? 'var(--muted)' : r >= 90 ? 'var(--p)' : r >= 80 ? 'var(--l)' : 'var(--a)'; };
+
+      function ring(rate) {
+        var R = 62, C = 2 * Math.PI * R, v = rate == null ? 0 : rate / 100;
+        return '<div class="ring"><svg width="100%" height="100%" viewBox="0 0 150 150" aria-hidden="true">' +
+          '<circle cx="75" cy="75" r="' + R + '" fill="none" stroke="var(--line)" stroke-width="12"/>' +
+          '<circle cx="75" cy="75" r="' + R + '" fill="none" stroke="' + rateCol(rate) + '" stroke-width="12" stroke-linecap="round" stroke-dasharray="' + (C * v).toFixed(1) + ' ' + C.toFixed(1) + '"/></svg>' +
+          '<div class="num"><div>' + (rate == null ? '–' : rate + '%') + '<small>lankomumas</small></div></div></div>';
+      }
+
+      function draw() {
+        var d = data, t = d.total;
+        var h = '<div class="me-top"><div class="mt-brand"><span class="logo logo-mt"><img class="logo-img" src="/favicon.svg" alt="" width="36" height="36"></span>Lankomumo žurnalas</div>' +
+          '<div class="right"><button class="btn small" id="logout">Atsijungti</button></div></div>';
+        var ini = d.name.split(' ').filter(Boolean).map(function (w) { return w[0]; }).slice(0, 2).join('').toUpperCase();
+        var av = d.photo ? '<img class="big-av" src="/api/photo?id=' + encodeURIComponent(d.id) + '&v=' + d.photo + '" alt="" onerror="this.outerHTML=\'<span class=big-av aria-hidden=true>' + esc(ini) + '</span>\'">' : '<span class="big-av" aria-hidden="true">' + esc(ini) + '</span>';
+        h += '<div class="who-row">' + av + '<div><h1>Sveiki, ' + esc(d.name.split(' ')[0] || 'mokiny') + '</h1><p class="lead">' + esc(d.name) + (d.grade ? ' · ' + esc(d.grade) + ' kl.' : '') + ' · ' + esc(dateLong(d.today)) + '</p></div></div>';
+
+        h += '<div class="card"><h2>Mano Fast Check QR</h2><div class="myqr-card"><div class="myqr" id="myQr"><p class="muted">Kraunama…</p></div><div><p class="sub" style="margin:0">Parodykite šį kodą mokinių tarybos nariui, kad jis pažymėtų jūsų lankomumą susirinkime.</p></div></div></div>';
+        h += '<div class="card"><h2>Žymėti lankomumą</h2><p class="sub">Nuskenuokite ekrane rodomą susirinkimo arba paprastos dienos lankomumo QR kodą.</p><button type="button" class="btn primary" id="openAttendanceScanner">Skenuoti QR kodą</button></div>';
+
+        if (fastResult) h += '<div class="alert okbox"><span aria-hidden="true">✅</span><div><b>Lankomumas pažymėtas</b><p>„' + esc(fastResult.activityName || fastResult.className) + '“' + (fastResult.date ? ' · ' + esc(fastResult.date) : '') + ' – pažymėta: dalyvavo.</p></div></div>';
+
+        if (d.risk.low || d.risk.streak) {
+          var msg = [];
+          if (d.risk.low) msg.push('Jūsų lankomumas (' + t.rate + '%) yra žemiau ' + d.risk.limit + '%.');
+          if (d.risk.streak) msg.push('Paskutinės ' + d.risk.streak + ' dienos iš eilės pažymėtos kaip nedalyvavote.');
+          h += '<div class="alert" role="alert"><span aria-hidden="true">⚠️</span><div><b>Reikia dėmesio</b><p>' + msg.join(' ') + ' Jei kuri nors diena pažymėta klaidingai, pasakykite tarybos vadovui.</p></div></div>';
+        } else if (t.rate != null) {
+          h += '<div class="alert okbox"><span aria-hidden="true">✅</span><div><b>Viskas gerai</b><p>Jūsų lankomumas yra tvarkingas. Taip ir toliau!</p></div></div>';
+        }
+
+        h += '<div class="card"><div class="hero">' + ring(t.rate) + '<div class="tiles">' +
+          ['P', 'L', 'A', 'E'].map(function (k) { return '<div class="tile" style="--c:' + ST[k][1] + '"><b>' + t[k] + '</b><span>' + ST[k][0] + '</span></div>'; }).join('') +
+          '</div></div></div>';
+
+        h += '<div class="card"><h2>Mano komitetai</h2>' + (d.committees.length ? '<div class="table-wrap"><table><thead><tr><th>Komitetas</th><th class="num">Dalyv.</th><th class="num">Vėl.</th><th class="num">Nedal.</th><th class="num">Rodiklis</th></tr></thead><tbody>' +
+          d.committees.map(function (c) { return '<tr><td>' + esc(c.name) + '</td><td class="num">' + c.P + '</td><td class="num">' + c.L + '</td><td class="num">' + c.A + '</td><td class="num"><span class="rate ' + rateCls(c.rate) + '">' + (c.rate == null ? '–' : c.rate + '%') + '</span></td></tr>'; }).join('') +
+          '</tbody></table></div>' : '<p class="muted">Jūs dar nepriskirtas jokiam komitetui.</p>') +
+          '<p class="sub" style="margin:12px 0 0;font-size:.8rem">Pateisintos dienos į rodiklį neįskaičiuojamos.</p></div>';
+
+        if (d.upcoming.length) {
+          h += '<div class="card"><h2>Artimiausios veiklos</h2><div class="list">' + d.upcoming.map(function (u) {
+            return '<div class="row"><span class="d">' + esc(dateLt(u.d)) + '</span><span class="t"><b>' + esc(u.name) + '</b><small>' + esc(u.com) + (u.from ? ' · ' + esc(u.from) + (u.to ? '–' + esc(u.to) : '') : '') + (u.place ? ' · ' + esc(u.place) : '') + '</small></span></div>';
+          }).join('') + '</div></div>';
+        }
+
+        var absences = d.absences || [], activityAbsences = d.activityAbsences || [], excuses = d.excuses || [];
+        var absenceOpts = absences.map(function (x) {
+          return '<option value="day|' + esc(x.classId) + '|' + esc(x.d) + '">' + esc(dateLong(x.d)) + ' · ' + esc(x.className) + '</option>';
+        }).join('') + activityAbsences.map(function (x) {
+          return '<option value="activity|' + esc(x.sessionId) + '">' + esc(dateLong(x.d)) + ' · ' + esc(x.activityName) + ' · ' + esc(x.className) + '</option>';
+        }).join('');
+        var excuseRows = excuses.map(function (x) {
+          var status = x.status === 'approved' ? ['Patvirtinta', 'var(--p)'] : x.status === 'rejected' ? ['Atmesta', 'var(--a)'] : x.status === 'cancelled' ? ['Atšaukta', 'var(--muted)'] : ['Laukiama', 'var(--l)'];
+          var review = x.reviewer ? '<small>' + (x.status === 'approved' ? 'Patvirtino ' : 'Atmetė ') + esc(x.reviewer) + (x.decidedAt ? ' · ' + esc(new Date(x.decidedAt).toLocaleDateString('lt-LT')) : '') + '</small>' : '';
+          return '<div class="row"><span class="d">' + esc(dateLt(x.d)) + '</span><span class="t"><b>' + esc(x.activityName || x.className) + '</b>' + (x.activityName ? '<small>' + esc(x.className) + '</small>' : '') + '<small>' + esc(x.reason) + '</small>' +
+            (x.status === 'rejected' && x.decisionReason ? '<small><b>Atmetimo priežastis:</b> ' + esc(x.decisionReason) + '</small>' : '') + review +
+            '</span><span class="excuse-status" style="color:' + status[1] + '">' + status[0] + '</span>' +
+            (x.status === 'pending' && d.allowExcuseChanges ? '<span><button type="button" class="btn small" data-excuse-edit="' + esc(x.id) + '" data-reason="' + esc(x.reason) + '">Taisyti</button> <button type="button" class="btn small danger" data-excuse-cancel="' + esc(x.id) + '">Atšaukti</button></span>' : '') + '</div>';
+        }).join('');
+        h += '<div class="card"><h2>Pasiteisinimai</h2><p class="sub">Pateikite pasiteisinimą už praleistą komiteto susitikimą arba veiklą. Veiklos pasiteisinimą galima pateikti iki nustatyto termino. Sprendimą matysite čia.</p>' +
+          (absenceOpts ? '<form id="excuseForm" class="excuse-form"><label>Praleidimas<select name="absence" required><option value="">Pasirinkite datą arba veiklą</option>' + absenceOpts + '</select></label>' +
+            '<label>Pasiteisinimo priežastis<textarea name="reason" maxlength="1000" required placeholder="Trumpai paaiškinkite praleidimo priežastį"></textarea></label>' +
+            '<div><button class="btn primary" type="submit">Pateikti pasiteisinimą</button><span id="excuseMsg" class="muted" role="status" style="margin-left:10px"></span></div></form>' :
+            '<p class="muted">Šiuo metu nėra pasiteisinti tinkamų praleidimų ar veiklų.</p>') +
+          '<h3 style="margin:18px 0 10px">Pateikti prašymai</h3>' + (excuseRows ? '<div class="list">' + excuseRows + '</div>' : '<p class="muted">Prašymų dar nepateikėte.</p>') + '</div>';
+
+        var hist = d.history.filter(function (x) { return !onlyIssues || x.s !== 'P'; });
+        h += '<div class="card"><h2>Istorija</h2><label class="toggle"><input type="checkbox" id="onlyIssues" ' + (onlyIssues ? 'checked' : '') + '> Rodyti tik praleidimus, vėlavimus ir pateisinimus</label>' +
+          (hist.length ? '<div class="list">' + hist.slice(0, 40).map(function (x) {
+            var mini = x.by ? x.by.split(' ').filter(Boolean).map(function (w) { return w[0]; }).slice(0, 2).join('').toUpperCase() : '';
+            var mph = x.byId && d.markers && d.markers[x.byId] ? '<img src="/api/photo?u=' + encodeURIComponent(x.byId) + '&v=' + d.markers[x.byId] + '" alt="" onerror="this.outerHTML=\'<i>' + esc(mini) + '</i>\'">' : '<i aria-hidden="true">' + esc(mini) + '</i>';
+            var by = x.by ? '<small>Pažymėjo <span class="mk">' + mph + '<b>' + esc(x.by) + '</b></span>' + (x.at ? ' · ' + esc(new Date(x.at).toLocaleDateString('lt-LT', { month: 'short', day: 'numeric' })) : '') + '</small>' : '';
+            return '<div class="row"><span class="d">' + esc(dateLt(x.d)) + '</span><span class="t">' + esc(x.c) + (x.a ? '<small>' + esc(x.a) + '</small>' : '') + by + '</span><span class="st" style="--c:' + ST[x.s][1] + '">' + ST[x.s][0] + '</span></div>';
+          }).join('') + '</div>' : '<p class="muted" style="margin:0">' + (onlyIssues ? 'Praleidimų nėra. Puiku!' : 'Įrašų dar nėra.') + '</p>') +
+          '</div>';
+        h += '<p class="muted" style="text-align:center;font-size:.78rem">Matote tik savo duomenis. Klaidas pranešykite tarybos administratoriui. <a href="/privatumas" style="color:inherit">Privatumo politika</a></p>';
+        root.innerHTML = h;
+        fetch('/api/qr?type=student&id=' + encodeURIComponent(d.id), { credentials: 'same-origin' })
+          .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || 'Nepavyko sukurti QR kodo.'); return j; }); })
+          .then(function (j) { var q = document.getElementById('myQr'); if (q) q.innerHTML = '<img src="' + j.dataUrl + '" alt="Mano Fast Check QR kodas">'; })
+          .catch(function (e) { var q = document.getElementById('myQr'); if (q) q.innerHTML = '<p class="muted">' + esc(e.message) + '</p>'; });
+        document.getElementById('logout').onclick = logout;
+        document.getElementById('openAttendanceScanner').onclick = openAttendanceScanner;
+        var c = document.getElementById('onlyIssues');
+        if (c) c.onchange = function () { onlyIssues = c.checked; draw(); };
+        var ef = document.getElementById('excuseForm');
+        if (ef) ef.onsubmit = submitExcuse;
+        root.querySelectorAll('[data-excuse-edit]').forEach(function (button) {
+          button.onclick = function () {
+            var reason = window.prompt('Pakeisti pasiteisinimo priežastį', button.dataset.reason || '');
+            if (reason == null) return;
+            reason = reason.trim();
+            if (!reason) { window.alert('Parašykite pasiteisinimo priežastį.'); return; }
+            changeExcuse('excuse-update', button.dataset.excuseEdit, reason);
+          };
+        });
+        root.querySelectorAll('[data-excuse-cancel]').forEach(function (button) {
+          button.onclick = function () {
+            if (window.confirm('Atšaukti šį laukiantį pasiteisinimo prašymą?')) changeExcuse('excuse-cancel', button.dataset.excuseCancel);
+          };
+        });
+      }
+
+      function changeExcuse(action, id, reason) {
+        fetch('/api/student', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ action: action, id: id, reason: reason }) })
+          .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok) throw new Error(j.error || 'Nepavyko pakeisti prašymo.'); return j; }); })
+          .then(function () { return fetch('/api/student', { credentials: 'same-origin' }).then(function (r) { return r.json(); }); })
+          .then(function (j) { if (!j.student) throw new Error('Prisijungimo sesija nebegalioja.'); data = j.student; draw(); })
+          .catch(function (e) { window.alert(e.message); });
+      }
+
+      function submitExcuse(ev) {
+        ev.preventDefault();
+        var form = ev.currentTarget, msg = document.getElementById('excuseMsg'), btn = form.querySelector('button[type="submit"]');
+        var parts = form.elements.absence.value.split('|');
+        if ((parts[0] === 'activity' && parts.length !== 2) || (parts[0] === 'day' && parts.length !== 3)) { msg.textContent = 'Pasirinkite praleidimą arba veiklą.'; return; }
+        var payload = parts[0] === 'activity'
+          ? { action: 'excuse-submit', activitySessionId: parts[1], reason: form.elements.reason.value }
+          : { action: 'excuse-submit', classId: parts[1], d: parts[2], reason: form.elements.reason.value };
+        btn.disabled = true; msg.textContent = 'Siunčiama…';
+        fetch('/api/student', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload) })
+          .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok) throw new Error(j.error || 'Nepavyko pateikti pasiteisinimo.'); return j; }); })
+          .then(function () { return fetch('/api/student', { credentials: 'same-origin' }).then(function (r) { return r.json(); }); })
+          .then(function (j) { if (!j.student) throw new Error('Prisijungimo sesija nebegalioja.'); data = j.student; draw(); })
+          .catch(function (e) { msg.textContent = e.message; btn.disabled = false; });
+      }
+
+      function logout() {
+        fetch('/api/student', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: 'logout' }) })
+          .catch(function () {}).then(function () { location.href = '/'; });
+      }
+
+      async function stopAttendanceScanner() {
+        var scanner = attendanceScanner;
+        attendanceScanner = null;
+        if (!scanner) return;
+        try { await scanner.stop(); } catch (e) {}
+        try { scanner.clear(); } catch (e) {}
+      }
+
+      function attendanceCheckFromQr(text) {
+        var url;
+        try { url = new URL(text, location.origin); } catch (e) { return null; }
+        if (url.origin !== location.origin || (url.pathname !== '/mano' && url.pathname !== '/mano.html')) return null;
+        var sessionId = url.searchParams.get('check'), classId = url.searchParams.get('daycheck');
+        var date = url.searchParams.get('date');
+        var qrToken = url.searchParams.get('token') || '';
+        if (sessionId && /^[A-Za-z0-9_-]{1,40}$/.test(sessionId) && !classId) {
+          return { action: 'fast-check', sessionId: sessionId, qrToken: qrToken };
+        }
+        if (classId && /^[A-Za-z0-9_-]{1,40}$/.test(classId) && /^\d{4}-\d{2}-\d{2}$/.test(date || '')) {
+          return { action: 'fast-check-day', classId: classId, date: date, qrToken: qrToken };
+        }
+        return null;
+      }
+
+      async function markAttendanceFromQr(text) {
+        if (attendanceScanBusy) return;
+        var check = attendanceCheckFromQr(text);
+        var status = document.getElementById('attendanceScanStatus');
+        if (!check) {
+          if (status) status.textContent = 'Tai nėra tinkamas lankomumo QR kodas.';
+          return;
+        }
+        attendanceScanBusy = true;
+        if (status) status.textContent = 'Žymimas lankomumas…';
+        try {
+          var response = await fetch('/api/student', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(check) });
+          var result = await response.json();
+          if (!response.ok) throw new Error(result.error || 'Nepavyko pažymėti lankomumo.');
+          fastResult = result;
+          await stopAttendanceScanner();
+          document.getElementById('attendanceScanDialog').close();
+          attendanceScanBusy = false;
+          var profileError = '';
+          try {
+            var profileResponse = await fetch('/api/student', { credentials: 'same-origin' });
+            var profile = await profileResponse.json();
+            if (!profileResponse.ok || !profile.student) throw new Error(profile.error || 'Nepavyko atnaujinti lankomumo duomenų.');
+            data = profile.student;
+          } catch (e) {
+            profileError = e.message;
+          }
+          draw();
+          if (profileError) {
+            var alert = document.createElement('div');
+            alert.className = 'alert';
+            alert.innerHTML = '<span aria-hidden="true">⚠️</span><div><b>Lankomumas pažymėtas</b><p>Profilio atnaujinti nepavyko. Atnaujinkite puslapį, kad pamatytumėte pakeitimus.</p></div>';
+            root.prepend(alert);
+          }
+        } catch (e) {
+          attendanceScanBusy = false;
+          if (status) status.textContent = e.message;
+        }
+      }
+
+      function openAttendanceScanner() {
+        var dialog = document.getElementById('attendanceScanDialog');
+        var status = document.getElementById('attendanceScanStatus');
+        var start = document.getElementById('startAttendanceScanner');
+        dialog.showModal();
+        status.textContent = 'Paspauskite „Įjungti kamerą“.';
+        start.hidden = false;
+      }
+
+      document.getElementById('startAttendanceScanner').addEventListener('click', async function () {
+        var status = document.getElementById('attendanceScanStatus');
+        var start = document.getElementById('startAttendanceScanner');
+        if (!window.Html5Qrcode) { status.textContent = 'Šiame įrenginyje QR skeneris neprieinamas.'; return; }
+        await stopAttendanceScanner();
+        try {
+          attendanceScanner = new Html5Qrcode('attendanceScanReader');
+          await attendanceScanner.start({ facingMode: 'environment' }, { fps: 10, qrbox: 220 }, markAttendanceFromQr);
+          status.textContent = 'Kamera įjungta. Nukreipkite į ekrane rodomą QR kodą.';
+          start.hidden = true;
+        } catch (e) {
+          await stopAttendanceScanner();
+          status.textContent = 'Nepavyko įjungti kameros. Patikrinkite kameros leidimą ir bandykite dar kartą.';
+        }
+      });
+      document.getElementById('closeAttendanceScanner').addEventListener('click', function () {
+        document.getElementById('attendanceScanDialog').close();
+      });
+      document.getElementById('dismissAttendanceScanner').addEventListener('click', function () {
+        document.getElementById('attendanceScanDialog').close();
+      });
+      document.getElementById('attendanceScanDialog').addEventListener('close', stopAttendanceScanner);
+
+      fetch('/api/student', { credentials: 'same-origin' }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+        .then(function (x) {
+          if (!x.ok) throw new Error(x.j.error || 'Klaida');
+          if (!x.j.student) { location.replace('/'); return; }
+          data = x.j.student;
+          var params = new URL(location.href).searchParams;
+          var sid = params.get('check'), classId = params.get('daycheck'), date = params.get('date'), qrToken = params.get('token');
+          var checkBody = sid ? { action: 'fast-check', sessionId: sid, qrToken: qrToken }
+            : classId ? { action: 'fast-check-day', classId: classId, date: date, qrToken: qrToken } : null;
+          if (!checkBody) { draw(); return; }
+          return fetch('/api/student', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(checkBody) })
+            .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || 'Nepavyko pažymėti lankomumo.'); return j; }); })
+            .then(function (j) { fastResult = j; draw(); history.replaceState({}, '', '/mano'); })
+            .catch(function (e) { fastResult = null; draw(); var alert = document.createElement('div'); alert.className = 'alert'; alert.innerHTML = '<span aria-hidden=\"true\">⚠️</span><div><b>Nepavyko pažymėti</b><p>' + esc(e.message) + '</p></div>'; root.prepend(alert); });
+        })
+        .catch(function (e) {
+          root.innerHTML = '<div class="card empty"><h2>Nepavyko įkelti duomenų</h2><p>' + esc(e.message) + '</p><a class="btn primary" href="/">Grįžti</a></div>';
+        });
+    })();
+  </script>
+</body>
+</html>
