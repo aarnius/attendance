@@ -9,7 +9,7 @@
   "dependencies": {
     "@neondatabase/serverless": "^1.0.2",
     "html5-qrcode": "^2.3.9",
-    "nodemailer": "^6.9.14",
+    "nodemailer": "^10.1.4",
     "qrcode": "^1.5.4"
   }
 }
