@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vercel.com/new/clone?repository-url=https://github.com/aarnius/dgat-community"><img alt="Deploy with Vercel" src="https://vercel.com/button"></a>
+  <a href="https://vercel.com/new/clone?repository-url=https://github.com/aarnius/attendance"><img alt="Deploy with Vercel" src="https://vercel.com/button"></a>
 </p>
 
 ## ✨ What it does
